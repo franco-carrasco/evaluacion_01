@@ -33,4 +33,4 @@ const renderProductDetail = () => {
     productDetail.innerHTML = productDetailChild;
 };
 
-renderProductDetail();
+document.addEventListener('DOMContentLoaded', renderProductDetail);

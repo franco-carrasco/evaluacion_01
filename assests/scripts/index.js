@@ -12,4 +12,4 @@ const main = () => {
     productsGrid.innerHTML = productsGridChildren;
 }
 
-main();
+document.addEventListener('DOMContentLoaded', main);

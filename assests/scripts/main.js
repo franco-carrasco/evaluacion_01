@@ -7,7 +7,6 @@ var headerContent = `
             <li><a href="index.html">Inicio</a></li>
             <li><a href="products.html">Productos</a></li>
             <li><a href="registration.html">Registro</a></li>
-            <li><a href="contact.html">Contacto</a></li>
         </ul>
     </nav>
 `;
