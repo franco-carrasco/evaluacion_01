@@ -1,0 +1,42 @@
+.pixel-store-banner {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #111, #222);
+}
+
+.pixel-store-banner h2 {
+    font-size: 36px;
+    color: #00ff99;
+}
+
+.pixel-store-banner p {
+    font-size: 18px;
+    margin: 10px 0 20px;
+}
+
+.pixel-store-banner .btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #00ff99;
+    color: #111;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: background 0.3s ease;
+}
+
+.pixel-store-banner .btn:hover {
+    background-color: #00cc77;
+}
+
+.highlights-products {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.highlights-products h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #00ff99;
+}
+

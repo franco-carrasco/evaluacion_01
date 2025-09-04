@@ -1,0 +1,20 @@
+
+.products {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.products h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #00ff99;
+    text-align: center;
+}
+
+.products-grid {
+    margin-top: 20px;
+}
+
+footer {
+    margin-top: 40px;
+}
